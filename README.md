@@ -13,3 +13,7 @@ A modular, LAN-based IoT framework featuring multi-MCU firmware (ESP32, STM32, e
 
 ## Quick Start
 - Check out the [Firmware README](./firmware/README.md) to start developing node code.
+
+## License
+
+This project is licensed under the [Apache License 2.0](./LICENSE).
